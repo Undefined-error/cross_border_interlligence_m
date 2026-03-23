@@ -1,0 +1,104 @@
+/* 完整底部输入框样式 (keyBord_footer) */
+.keyBord_footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  /* 最小高度，内容增高时自动撑开 */
+  min-height: 270rpx;
+  background: #fff;
+  border-top: 2rpx solid #EEEEEE;
+  display: flex;
+  flex-direction: column;
+  padding: 0 24rpx;
+  // padding-bottom:  /* 下填充由脚本动态设置 */ 0;
+  transition: 0.2s;
+
+  &.focused {
+    border-radius: 20rpx 20rpx 0 0;
+    border: none;
+  }
+
+  .input-area {
+    display: flex;
+    align-items: flex-start;
+    /* 允许 textarea 多行撑高 */
+    padding: 20rpx 0;
+
+    .img {
+      width: 60rpx;
+      height: 60rpx;
+      margin-right: 6rpx;
+      opacity: 0.6;
+    }
+
+    .input-box {
+      flex: 1;
+      font-size: 30rpx;
+      line-height: 1.4;
+      min-height: 80rpx;
+      // padding: 10rpx 20rpx;
+      border-radius: 8rpx;
+      border: none;
+    }
+  }
+
+  .handleArea {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .left {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+
+      .item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10rpx 14rpx;
+        border-radius: 10rpx;
+        background: #fff;
+        box-shadow: 0 2rpx 28rpx rgba(158, 158, 158, 0.1);
+        margin: 0 6rpx;
+        color: #333;
+        border: 2rpx solid #EEEEEE;
+        font-size: 22rpx;
+
+        .img {
+          width: 40rpx;
+          height: 40rpx;
+          margin-right: 12rpx;
+        }
+      }
+
+      .active {
+        border: 2rpx solid #647efd;
+        color: #647efd;
+        background: #f0f4f9;
+      }
+    }
+
+    .right {
+      .send-button {
+        width: 88rpx;
+        height: 88rpx;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .doing {
+        background-color: #4d6bfe;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        width: 68rpx !important;
+        height: 68rpx !important;
+        box-shadow: 0 2rpx 28rpx rgba(158, 158, 158, 0.1);
+      }
+    }
+  }
+}

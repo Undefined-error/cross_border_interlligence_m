@@ -1,0 +1,185 @@
+$color-primary: #343a40;
+$color-secondary: #4d6bfe;
+
+$color-success: #13d133;
+$color-danger: #dc3545;
+$color-warning: #ffc107;
+$color-info: #17a2b8;
+
+$color-light: #f8f9fa;
+$color-dark: #343a40;
+
+$font-size-base: 16px;
+$font-size-lg: 20px;
+$font-size-sm: 14px;
+
+$line-height-base: 1.5;
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin text-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.box_shadow {
+  box-shadow: 2px 2px 12px 0 rgba(0, 0, 0, 0.3);
+}
+
+.text-primary {
+  color: $color-primary;
+}
+
+.text-secondary {
+  color: $color-secondary;
+}
+
+.text-success {
+  color: $color-success;
+}
+
+.text-danger {
+  color: $color-danger;
+}
+
+.text-warning {
+  color: $color-warning;
+}
+
+/* @markDownItCss 通用样式配置 */
+
+.custom-hr {
+  margin: 12px 0;
+  border: none;
+  border-top: 2px dashed #aaa;
+}
+
+.custom-table {
+  margin-top: 6px;
+  border: #343a40 1px solid;
+  border-collapse: collapse;
+  text-align: center;
+  background-color: #fcf9f9;
+
+  th {
+    background-color: $color-dark;
+    color: #fff;
+  }
+
+  td,
+  th {
+    border: #343a40 1px solid;
+    padding: 8px 16px;
+  }
+}
+
+.custom-h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: $color-secondary;
+  margin: 24px 0 12px;
+}
+
+.custom-h2 {
+  font-size: 20px;
+  font-weight: bold;
+  color: $color-secondary;
+  margin: 18px 0 12px;
+}
+
+.custom-h3 {
+  font-size: 18px;
+  font-weight: bold;
+  color: $color-secondary;
+  margin: 16px 0 12px;
+}
+
+.footnotes-sep {
+  margin: 12px 0;
+  border: none;
+  border-top: 2px dashed #aaa;
+}
+
+.footnote-ref {
+  min-width: 100rpx;
+  display: inline-block !important;
+}
+.custom_ref {
+  min-width: 100rpx;
+  display: flex;
+  flex-wrap: nowrap;
+  color: $color-secondary !important;
+  box-shadow: #e4e2e26e 2px 2px 1px 1px !important;
+  font-size: 12px;
+  padding: 2px 8px !important;
+  margin: 0 2px;
+  border-radius: 50%;
+  transition: all 0.3s;
+  position: relative;
+  .custom_ref_icon {
+    display: inline-block !important;
+    position: relative;
+    top: 2px;
+    width: 12px;
+    height: 12px;
+    margin-right: 4px;
+    background: url('/static/icon/quote.svg') no-repeat center;
+    background-size: contain;
+  }
+  // #ifdef MP-WEIXIN
+  rich-text {
+    display: inline-block !important;
+  }
+  // #endif
+}
+
+.custom_ref:hover {
+  background-color: #f8f9fa;
+}
+
+.custom-pre {
+  background-color: $color-primary;
+  color: #fff;
+  padding: 12px;
+  border-radius: 4px;
+  overflow: auto;
+  margin: 6px 12px;
+}
+
+.footnote-item {
+  a {
+    color: $color-secondary;
+  }
+}
+.thinkContext {
+  .footnotes,
+  .footnotes-sep {
+    display: none;
+  }
+}
+
+.text-align-left {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+}
+
+.text-align-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.text-align-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: right;
+}

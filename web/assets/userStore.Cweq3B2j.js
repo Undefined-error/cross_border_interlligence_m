@@ -1,0 +1,1 @@
+import{R as s,x as o,aQ as e}from"./index-DyOMbhCU.js";const t=s("user",{state:()=>({token:o("token")||"",userInfo:o("userInfo")||{},safeTop:0,safeBottom:0}),actions:{setUserInfo(s){this.userInfo=s},setToken(s){this.token=s},logout(){this.token="",this.userInfo={},e("token"),e("userInfo")}}});export{t as u};

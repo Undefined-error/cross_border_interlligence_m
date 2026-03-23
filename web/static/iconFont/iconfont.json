@@ -1,0 +1,16 @@
+{
+  "id": "4251844",
+  "name": "原型",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "9072157",
+      "name": "四角星",
+      "font_class": "sijiaoxing",
+      "unicode": "e722",
+      "unicode_decimal": 59170
+    }
+  ]
+}

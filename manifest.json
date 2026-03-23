@@ -1,0 +1,161 @@
+{
+    "name" : "前海路书",
+    "appid" : "__UNI__DD10398",
+    "description" : "",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "transformPx" : false,
+    // manifest.json 文件中
+    // ... (其他顶层配置如 name, appid, app-plus, mp-weixin 等) ...
+    "h5" : {
+        // --- 您的核心配置 ---
+        "publicPath" : "/m/",
+        "router" : {
+            "mode" : "history",
+            "base" : "/m/"
+        },
+        "devServer" : {
+            "disableHostCheck" : true
+        },
+        // "port": 8080,          // 可选：指定开发服务器端口，默认为8080
+        // "https": false,          // 可选：是否启用 HTTPS 开发服务器
+        // "proxy": {             // 可选：配置开发时的代理规则，用于跨域请求后端API
+        //   "/api": {
+        //     "target": "https://your-backend-api-domain.com", // 您的后端API服务器地址
+        //     "changeOrigin": true,      // 是否改变源
+        //     "secure": false,           // 如果后端是https，需要根据情况设置
+        //     "pathRewrite": {         // 可选：重写路径
+        //       "^/api": ""            // 例如，将 /api/users 重写为 /users
+        //     }
+        //   }
+        // }
+        // --- 其他常用和推荐的配置项 (根据需要选用和修改) ---
+        "title" : "蓝海路书", // 浏览器标签页和应用标题，请替换为您的应用名称
+
+        // "template": "public/index.html", // 可选：自定义H5模板文件的路径 (相对于项目根目录)
+        // 如果您需要深度定制入口HTML文件结构（如引入特定第三方脚本），可以使用此配置
+        "async" : {
+            // 异步加载组件的配置
+            // "loading": "AsyncLoading", // 可选：指定异步组件加载时显示的全局组件名称 (需在项目中定义此组件)
+            // "error": "AsyncError",     // 可选：指定异步组件加载失败时显示的全局组件名称 (需在项目中定义此组件)
+            "delay" : 200, // 可选：延迟显示 loading 组件的时间 (毫秒)
+            "timeout" : 10000 // 可选：异步组件加载超时时间 (毫秒)
+        },
+        "optimization" : {
+            // 构建优化相关配置
+            "treeShaking" : {
+                // 摇树优化，移除未使用的代码，减小包体积
+                "enable" : true // 建议保持启用
+            }
+        },
+        // "prefetch": { "enable": false }, // 可选：是否启用资源预取 (prefetch)，默认为true。根据项目情况调整。
+        // "preload": { "enable": false }   // 可选：是否启用资源预加载 (preload)，默认为true。根据项目情况调整。
+        "sdkConfigs" : {
+            // 第三方SDK配置，例如地图、支付、微信JSSDK等
+            // "maps": {
+            //   "qqmap": {
+            //     "key": "您在腾讯位置服务申请的Key"
+            //   }
+            //   // "amap": { ... } // 高德地图等
+            // },
+            // "payment": {
+            //   // 支付相关配置
+            // },
+            "jssdk" : {
+                // 微信JSSDK配置示例
+                "debug" : false, // 是否开启调试模式
+                "jsApiList" : [
+                    // 需要使用的JS接口列表
+                    "chooseImage",
+                    "previewImage",
+                    "getLocation",
+                    "openLocation"
+                ]
+            }
+        },
+        "uniStatistics" : {
+            // uni-app 官方统计服务
+            "enable" : false // 默认为 false，如果需要使用官方统计，请设为 true 并确保已开通相关服务
+        },
+        // "serviceworker": { // PWA Service Worker 配置 (如果需要PWA功能)
+        //   "filename": "service-worker.js", // Service Worker 文件名
+        //   "autoRegister": true,          // 是否自动注册
+        //   "navigateFallbackURL": "/aimobile/index.html" // navigateFallback 需要指向正确的入口 HTML
+        // },
+        "topWindow" : {
+            // H5 顶层窗口的全局样式 (当页面未使用 "navigationStyle": "custom" 时生效)
+            // 类似于 globalStyle，但专用于 H5 的原生导航栏模拟
+            "navigationBarTextStyle" : "black", // 导航栏标题颜色，仅支持 black/white
+            "navigationBarTitleText" : "前海路书", // 导航栏标题文字内容
+            "navigationBarBackgroundColor" : "#F8F8F8", // 导航栏背景颜色
+            "backgroundColor" : "#F8F8F8" // 窗口背景色
+        },
+        // "maxWidth": 750, // 可选：用于PC端适配，限制页面最大宽度，超出则两侧留白。单位 px。
+        "darkmode" : false // 是否启用深色模式适配，默认为 false。启用后需配合CSS变量实现主题切换。
+    },
+    // ... (其他顶层配置如 uniIdRouter, easycom 等) ...
+    /* 5+App特有相关 */
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "蓝海路书",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        /* 模块配置 */
+        "modules" : {},
+        /* 应用发布信息 */
+        "distribute" : {
+            /* android打包配置 */
+            "android" : {
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_LOGS\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.GET_ACCOUNTS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+                    "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
+                ]
+            },
+            /* ios打包配置 */
+            "ios" : {},
+            /* SDK配置 */
+            "sdkConfigs" : {}
+        }
+    },
+    /* 快应用特有相关 */
+    "quickapp" : {},
+    /* 小程序特有相关 */
+    "mp-weixin" : {
+        "appid" : "wx960818256e9d6418",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true
+    },
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "vueVersion" : "3"
+}

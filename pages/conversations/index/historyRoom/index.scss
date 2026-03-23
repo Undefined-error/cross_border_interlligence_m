@@ -1,0 +1,98 @@
+.room {
+    background-color: #f5f7f9;
+    min-height: 100vh;
+}
+
+.navTile {
+    font-weight: bold;
+    font-size: 32rpx;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #ffffff;
+    z-index: 999;
+    padding: 20rpx 30rpx;
+    box-shadow: 0 4rpx 6rpx rgba(148, 148, 148, 0.1);
+
+    .nav-item {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-title {
+        flex: 1;
+    }
+
+    .history-icon {
+        width: 70rpx;
+        height: 70rpx;
+        margin-left: 20rpx;
+    }
+}
+
+.zw {
+    height: 100rpx;
+    // #ifdef MP
+    height: 180rpx;
+    // #endif
+}
+
+.card-container {
+    padding: 0 20rpx;
+    // #ifdef MP
+    padding-bottom: 40rpx;
+    // #endif
+}
+
+.card {
+    padding: 20rpx;
+    margin: 20rpx auto;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border-radius: 16rpx;
+    box-shadow: 0 4rpx 6rpx rgba(167, 166, 166, 0.1);
+    transition: all 0.3s ease;
+
+    &:hover {
+        transform: translateY(-4rpx);
+        box-shadow: 0 6rpx 12rpx rgba(65, 65, 65, 0.15);
+    }
+}
+
+.card .title {
+    font-weight: bold;
+    font-size: 28rpx;
+    color: #333;
+}
+
+.card .action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #acacac;
+    font-size: 22rpx;
+    margin-top: 20rpx;
+
+    .do {
+        background-color: #f8711d;
+        padding: 12rpx;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0.8;
+        transition: all 0.3s ease;
+        width: 54rpx;
+        height: 54rpx;
+
+        &.hover {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+    }
+}

@@ -1,0 +1,297 @@
+.history-icon {
+    position: fixed;
+    right: 28rpx;
+    // #ifdef MP
+    left: 98rpx;
+    // #endif
+    width: 64rpx;
+    height: 64rpx;
+    z-index: 999999;
+}
+
+.answer-text {
+    white-space: pre-wrap
+}
+
+.titleStyle {
+    width: 400rpx;
+    color: #484848;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.chatRoomContainer {
+    width: 100%;
+    height: 100vh;
+    padding: 0 40rpx;
+    position: absolute;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    .bottomAction {
+        width: 96rpx;
+        height: 96rpx;
+        box-shadow: 0rpx 8rpx 32rpx 0rpx rgba(0, 0, 0, 0.16);
+        border: 3rpx solid #4D6BFE;
+        border-radius: 50%;
+        position: absolute;
+        bottom: 288rpx;
+        z-index: 99999;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #FFFFFF;
+        .svgIcon{
+            width: 50%;
+        }
+    }
+
+    /* 空状态 */
+    .empty-state {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 300rpx;
+        font-weight: 700;
+        color: #222;
+        margin-bottom: 60rpx;
+
+        .logo-icon {
+            width: 140rpx;
+            height: 140rpx;
+            margin-bottom: 40rpx;
+            border-radius: 50%;
+        }
+
+        .phone-number {
+            font-size: 40rpx;
+            line-height: 72rpx;
+            margin-bottom: 10rpx;
+            text-align: center;
+        }
+
+        .assistant-message {
+            font-size: 32rpx;
+            line-height: 1.5;
+            padding: 0 12rpx;
+            color: #444;
+        }
+    }
+
+    .message-list {
+        flex: 1;
+        /* 自动填满剩余空间 */
+        overflow-y: scroll;
+        max-height: 100%;
+        box-sizing: border-box;
+        padding-top: 90rpx;
+        padding-bottom: 290rpx;
+    }
+
+    .message-item {
+        display: flex;
+        flex-direction: column;
+
+        .thinking {
+            margin-bottom: 14rpx;
+        }
+    }
+
+    .question {
+        font-size: 32rpx;
+        line-height: 1.8;
+        letter-spacing: 0.5px;
+        color: #000000;
+        font-weight: bold;
+        padding: 0 20rpx;
+    }
+
+    .answer {
+        display: flex;
+        align-items: flex-start;
+        margin: 20rpx;
+
+        .assistant-avatar {
+            width: 60rpx;
+            height: 60rpx;
+            border-radius: 50%;
+            margin-right: 16rpx;
+        }
+
+        .answer-bubble {
+            font-size: 32rpx;
+            line-height: 1.8;
+            letter-spacing: 0.5px;
+            color: #333;
+            border-radius: 16rpx;
+            transition: transform 0.2s ease;
+        }
+    }
+
+    /* 思考内容气泡内样式 - 保留原样 */
+    .think-content {
+        background: #f5f6fa;
+        border-radius: 16rpx;
+        padding: 16rpx 24rpx;
+        margin-bottom: 12rpx;
+        font-size: 28rpx;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+        font-weight: bold;
+    }
+
+    .openThink {
+        position: relative;
+        background: #f5f6fa;
+        border-radius: 16rpx;
+
+        .think-content {
+            border-radius: 16rpx;
+            margin-bottom: 12rpx;
+            font-size: 28rpx;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            position: relative;
+
+            .thinkNav {
+                display: flex;
+                color: rgb(0, 0, 0);
+                font-weight: bold;
+                width: 100%;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 40rpx;
+
+                .son {
+                    display: flex;
+                    align-items: center;
+                }
+
+                .second {
+                    font-weight: normal;
+                    margin-left: 20rpx;
+                    font-size: 24rpx;
+                }
+            }
+
+            .blueBox {
+                padding-right: 14rpx;
+                padding-left: 40rpx;
+                border-left: 2px solid #EEEEEE;
+                position: relative;
+                margin-left: 20rpx;
+
+                .blue-dot {
+                    width: 26rpx;
+                    height: 26rpx;
+                    border-radius: 50%;
+                    background: #4d6afe36;
+                    position: absolute;
+                    left: -15rpx;
+                    margin-top: 10rpx;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    .dot-son {
+                        width: 12rpx;
+                        height: 12rpx;
+                        background: #4D6BFE;
+                        border-radius: 50%;
+                    }
+                }
+
+                .think-text {
+                    white-space: pre-wrap;
+                    line-height: 1.6;
+                }
+            }
+        }
+    }
+
+
+    .think-text {
+        color: #909193;
+    }
+
+    .ok-think {
+        color: rgb(0, 0, 0);
+        font-weight: bold;
+    }
+
+    .second {
+        color: #999;
+        margin-left: 6rpx;
+    }
+
+    /* 滚动到底部动画 */
+    .scroll-bottom-hint {
+        text-align: center;
+        font-size: 24rpx;
+        color: #aaa;
+        margin: 10rpx 0;
+    }
+}
+
+.keyboard-area {
+    // 新增样式，让键盘区域固定在底部
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: fit-content;
+    z-index: 9999;
+}
+
+.keyboard-placeholder {
+    /* 占位元素高度与键盘区域保持一致 */
+    height: fit-content;
+    height: 280rpx;
+}
+
+.typing-indicator {
+    display: flex;
+    align-items: center;
+    height: 24px;
+    padding: 8px;
+    margin-top: 24rpx;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    margin: 0 4px;
+    border-radius: 50%;
+    background-color: #999;
+    animation: blink 1s infinite;
+}
+
+.dot:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.dot:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes blink {
+
+    0%,
+    80%,
+    100% {
+        opacity: 0.2;
+    }
+
+    40% {
+        opacity: 1;
+    }
+}

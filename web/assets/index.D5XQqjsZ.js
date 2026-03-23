@@ -1,0 +1,1 @@
+import{r as e}from"./request.Bdkvalo0.js";function o(o){return e({url:"/sms/sendCode",method:"GET",params:{zoneCode:"+86",type:1,phoneNumber:o}})}function r(o){return e({url:"/ai/loginByPhone",method:"POST",data:o})}function t(){return e({url:"/logout",method:"POST"})}export{r as a,t as l,o as s};
